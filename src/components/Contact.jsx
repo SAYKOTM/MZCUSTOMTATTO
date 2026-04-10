@@ -75,17 +75,11 @@ ${form.descripcion}`;
                             <MapPin className="icon" />
                             <div>
                                 <h4>Ubicación</h4>
-                                <p>Av. Providencia 1234, Santiago</p>
+                                <p>La Cisterna, Santiago</p>
                             </div>
                         </div>
 
-                        <div className="info-item">
-                            <Mail className="icon" />
-                            <div>
-                                <h4>Email</h4>
-                                <p>contacto@inkart.cl</p>
-                            </div>
-                        </div>
+                        
 
                         <div className="info-item">
                             <Phone className="icon" />
